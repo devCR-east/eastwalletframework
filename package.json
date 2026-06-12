@@ -1,6 +1,7 @@
 {
-  "name": "east-wallet-framework",
+  "name": "eastwalletframework",
   "version": "0.1.0",
+  "description": "Non-custodial wallet - Secure in Your Hands",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -12,12 +13,16 @@
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "next": "^14.0.0",
-    "ethers": "^5.7.2"
+    "ethers": "^5.7.2",
+    "qrcode.react": "^1.0.1"
   },
   "devDependencies": {
     "typescript": "^5.0.0",
-    "@types/react": "^18.2.0",
-    "@types/react-dom": "^18.2.0",
-    "@types/node": "^20.0.0"
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^3.3.0"
   }
 }
